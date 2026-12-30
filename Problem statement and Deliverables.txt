@@ -1,0 +1,32 @@
+BFSI domain (Banking, Financial Services and Insurance): Home Loan Approval Analysis
+
+
+Problem Statement
+
+A housing finance company receives loan applications from customers in urban, semi-urban and rural areas. The management team has noticed that a large share of applications are rejected, and they are not sure which applicant characteristics drive these decisions. They want to understand who gets approved, who gets rejected, and which customer groups the company should focus on to grow lending while keeping risk low.
+
+You are tasked with analyzing the company's loan application dataset to answer the following overarching business question:
+
+"How can the company use its loan application data to understand what drives loan approval, identify its best customer segments, and improve its lending strategy?"
+
+Key Questions to Answer
+
+1. What is the overall loan approval rate?
+2. How does credit history affect the chances of approval?
+3. How do income, loan amount and loan term differ between approved and rejected applications?
+4. Do approval rates differ by property area (urban, semi-urban, rural), education, marital status or number of dependents?
+5. Do applicants with a co-applicant get approved more often?
+6. Which customer segments have the highest approval rates and the highest loan amounts, and which are the riskiest?
+
+
+Deliverables
+
+1. Data Cleaning (Python): Clean the raw dataset by handling missing values, converting units (loan amount in rupees, loan term in years) and adding derived columns such as total income and income band.
+
+2. Data Analysis (Excel): Use pivot tables, formulas and charts to calculate approval rates and compare customer segments (credit history, property area, income band, education, dependents).
+
+3. Visualization and Insights (Power BI): Build an interactive dashboard with KPIs (total applications, approval rate, average loan amount, average income) and visuals that show approval patterns, with slicers for filtering.
+
+4. Report and Presentation: Write a clear report summarizing the key findings and business recommendations, and prepare a short presentation for stakeholders.
+
+5. GitHub Repository: Include the raw and cleaned datasets, Python code, the Excel analysis file and the Power BI dashboard file in a well-structured repository.
